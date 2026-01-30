@@ -1,0 +1,76 @@
+/* Header Styling */
+.header {
+    background-color: #0a0a45; /* Updated color */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    min-height: 30px;
+}
+
+/* Header-right for user session info */
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+/* Navbar Dropdown */
+.navbar-dropdown {
+    position: relative;
+}
+
+.username {
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.username:hover {
+    color: #C43C7A; /* Change color on hover */
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #f4f4f4;
+    min-width: 150px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-menu a {
+    color: #0a0a45; /* Match the header background color */
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-menu a:hover {
+    background-color: #ddd;
+}
+
+/* Show dropdown when hovering over the username */
+.navbar-dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Login link styling */
+.login-link {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: #C43C7A; /* Color when not logged in */
+    border-radius: 5px;
+    margin-left: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.login-link:hover {
+    background-color: #a1355f;
+}

@@ -1,0 +1,118 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+.main-content {
+    padding: 20px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.back-button {
+    background-color: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+    margin-right: 10px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+}
+
+.complaint-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.details h3 {
+    font-size
+css
+Copy code
+    20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.details p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.status {
+    font-weight: 700;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.upload-picture-section {
+    margin-top: 20px; /* Space between details and upload section */
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+}
+
+.upload-picture-section h4 {
+    margin-bottom: 10px;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.upload-button {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.upload-button:hover {
+    background-color: #e8e8e8;
+}
+
+.upload-button i {
+    margin-right: 8px;
+}
+
+.upload-button input {
+    display: none;
+}
+
+.finish-button {
+    display: block;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.finish-button:hover {
+    background-color: #218838;
+}
+
